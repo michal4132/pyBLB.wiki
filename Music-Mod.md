@@ -1,5 +1,5 @@
 # Music Mod
-This mod replaces original music with KGB Projekt covers
+This mod replaces original music with covers from KGB Projekt
 
 
 ## Prerequisites
