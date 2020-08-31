@@ -1,4 +1,6 @@
 # Music Mod
+This mod replaces original music with KGB Projekt covers
+
 
 ## Prerequisites
 For now only Linux is supported
