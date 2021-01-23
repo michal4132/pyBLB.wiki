@@ -3,7 +3,7 @@ This mod replaces original music with covers from KGB Projekt
 
 
 ## Prerequisites
-For now only Linux is supported
+
 ```bash
 pip3 install youtube-dl pywave pillow
 ```
